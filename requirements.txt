@@ -1,0 +1,15 @@
+# Core simulation
+mujoco>=3.1.6
+mujoco-python-viewer>=0.1.4
+
+# Math & arrays
+numpy>=1.26.4
+
+# Async HTTP server
+aiohttp>=3.9.5
+
+# Camera / image handling
+opencv-python>=4.10.0.84
+
+# Utilities
+requests>=2.32.3
